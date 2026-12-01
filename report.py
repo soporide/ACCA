@@ -216,6 +216,19 @@ section{padding:2.5rem 0;border-bottom:1px solid var(--line);scroll-margin-top:1
 figure{margin:1.2rem 0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}img{max-width:100%;height:auto;display:block;margin:auto}figcaption{padding:.7rem 1rem;color:var(--muted);border-top:1px solid #e4ebe7;font-size:.9rem}details{border-top:1px solid var(--line);padding:.72rem 0}summary{cursor:pointer;font-weight:650;color:var(--teal)}summary:focus-visible,a:focus-visible,.scroll:focus-visible{outline:2px solid #a54c30;outline-offset:2px}.inside{margin:.8rem 0 .4rem;padding-left:clamp(7px,2vw,20px);border-left:2px solid #cfdfd7}.links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;font-size:.92rem}footer{padding-block:1.4rem 2rem;color:var(--muted)}@media(max-width:600px){th,td{padding:.5rem;font-size:.82rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 """
 
+SAVE_REPORT = r"""
+document.getElementById("save-report").addEventListener("click", function (event) {
+    event.preventDefault();
+    const report = new Blob(["<!doctype html>\n", document.documentElement.outerHTML], {type: "text/html;charset=utf-8"});
+    const url = URL.createObjectURL(report);
+    const download = document.createElement("a");
+    download.href = url;
+    download.download = "result.html";
+    download.click();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+});
+"""
+
 
 def main():
     if any(not (ROOT/'media'/name).exists() for name in ('av1-service.gif','av3-service.gif','standby-coverage.gif')):
@@ -229,8 +242,9 @@ def main():
     doc=(f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
          f'<title>ACCA experiment results</title><link rel="icon" href="data:,"><style>{STYLE}</style></head><body><header><h1>ACCA experiment results</h1>'
          '<p>Standby timing, link-loss forecasts and checkpoint behavior on the AV0–AV3 and link-loss samples.</p>'
-         '<a href="" download="result.html">Save report offline</a></header>'
-         f'<nav aria-label="Results sections">{nav}</nav><main>{body}</main><footer>Results apply to the included Sample data.</footer></body></html>\n')
+         '<a id="save-report" href="" download="result.html">Save report offline</a></header>'
+         f'<nav aria-label="Results sections">{nav}</nav><main>{body}</main><footer>Results apply to the included Sample data.</footer>'
+         f'<script>{SAVE_REPORT}</script></body></html>\n')
     (ROOT/'result.html').write_text(doc,encoding='utf-8')
     print('Wrote result.html')
 

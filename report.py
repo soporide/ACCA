@@ -1,4 +1,5 @@
-"""Build the public results report from local tables and figures."""
+"""Build a single-file results report with embedded figures and downloads."""
+import base64
 import csv
 import html
 import json
@@ -19,16 +20,23 @@ def data_rows(path):
         return list(csv.DictReader(stream))
 
 
+def embedded_file(location):
+    path = ROOT / location
+    media_types = {
+        '.png': 'image/png', '.gif': 'image/gif', '.gz': 'application/gzip',
+        '.csv': 'text/csv', '.json': 'application/json', '.md': 'text/markdown',
+    }
+    encoded = base64.b64encode(path.read_bytes()).decode('ascii')
+    return f'data:{media_types[path.suffix]};base64,{encoded}'
+
+
 def link(location, label):
-    if not (ROOT/location).is_file():
-        raise FileNotFoundError(location)
-    return f'<a href="{esc(location)}">{esc(label)}</a>'
+    filename = location.replace('/results/', '/').replace('/', '-')
+    return f'<a download="{esc(filename)}" href="{embedded_file(location)}">{esc(label)}</a>'
 
 
 def figure(path, caption):
-    if not (ROOT/path).is_file():
-        raise FileNotFoundError(path)
-    return f'<figure><img loading="lazy" src="{esc(path)}" alt="{esc(caption)}"><figcaption>{esc(caption)}</figcaption></figure>'
+    return f'<figure><img loading="lazy" src="{embedded_file(path)}" alt="{esc(caption)}"><figcaption>{esc(caption)}</figcaption></figure>'
 
 
 def table(title, columns, rows):
@@ -203,7 +211,7 @@ STYLE = """
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,sans-serif;line-height:1.55;background:var(--paper)}
 header{background:#143a3c;color:#f8fcf8;padding:clamp(32px,6vw,78px) max(5vw,calc((100vw - 1120px)/2))}
 h1,h2{font-family:Georgia,serif;letter-spacing:-.035em;line-height:1.1}h1{font-size:clamp(2.5rem,6vw,5rem);font-weight:normal;margin:0 0 1rem}header p{font-size:1.13rem;max-width:64ch;margin:0;color:#dceae3}
-nav,main,footer{max-width:1180px;margin:auto;padding-inline:clamp(16px,4vw,32px)}nav{display:flex;gap:1rem 2rem;flex-wrap:wrap;padding-block:15px;border-bottom:1px solid var(--line)}a{color:var(--teal);text-underline-offset:3px}nav a{font-weight:650;text-decoration:none}a:hover{text-decoration:underline}
+nav,main,footer{max-width:1180px;margin:auto;padding-inline:clamp(16px,4vw,32px)}nav{display:flex;gap:1rem 2rem;flex-wrap:wrap;padding-block:15px;border-bottom:1px solid var(--line)}a{color:var(--teal);text-underline-offset:3px}nav a{font-weight:650;text-decoration:none}a:hover{text-decoration:underline}header a{display:inline-block;margin-top:1rem;color:#fff;font-weight:650}
 section{padding:2.5rem 0;border-bottom:1px solid var(--line);scroll-margin-top:1rem}h2{font-size:clamp(1.9rem,4vw,3rem);font-weight:normal;margin:0 0 1rem}h3{font-size:1.28rem;margin:1.5rem 0 .25rem}p{max-width:83ch;margin:1rem 0}.scroll{overflow:auto;margin:1rem 0 1.5rem}table{border-collapse:collapse;width:100%;background:#fff;font-size:.91rem;font-variant-numeric:tabular-nums}caption{text-align:left;font-weight:bold;font-size:1rem;background:var(--paper);padding:.65rem 0}th,td{padding:.58rem .75rem;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}thead th{background:#e8f0ec;color:#294749;line-height:1.35;vertical-align:bottom}th:first-child{text-align:left}tbody th{font-weight:580}tbody tr:hover{background:#f3f7f3}
 figure{margin:1.2rem 0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}img{max-width:100%;height:auto;display:block;margin:auto}figcaption{padding:.7rem 1rem;color:var(--muted);border-top:1px solid #e4ebe7;font-size:.9rem}details{border-top:1px solid var(--line);padding:.72rem 0}summary{cursor:pointer;font-weight:650;color:var(--teal)}summary:focus-visible,a:focus-visible,.scroll:focus-visible{outline:2px solid #a54c30;outline-offset:2px}.inside{margin:.8rem 0 .4rem;padding-left:clamp(7px,2vw,20px);border-left:2px solid #cfdfd7}.links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;font-size:.92rem}footer{padding-block:1.4rem 2rem;color:var(--muted)}@media(max-width:600px){th,td{padding:.5rem;font-size:.82rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 """
@@ -219,8 +227,9 @@ def main():
     nav=''.join(f'<a href="#{k}">{name}</a>' for k,name,_ in sections)
     body=''.join(f'<section id="{k}">{body}</section>' for k,_,body in sections)
     doc=(f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-         f'<title>ACCA experiment results</title><style>{STYLE}</style></head><body><header><h1>ACCA experiment results</h1>'
-         '<p>Standby timing, link-loss forecasts and checkpoint behavior on the AV0–AV3 and link-loss samples.</p></header>'
+         f'<title>ACCA experiment results</title><link rel="icon" href="data:,"><style>{STYLE}</style></head><body><header><h1>ACCA experiment results</h1>'
+         '<p>Standby timing, link-loss forecasts and checkpoint behavior on the AV0–AV3 and link-loss samples.</p>'
+         '<a href="" download="result.html">Save report offline</a></header>'
          f'<nav aria-label="Results sections">{nav}</nav><main>{body}</main><footer>Results apply to the included Sample data.</footer></body></html>\n')
     (ROOT/'result.html').write_text(doc,encoding='utf-8')
     print('Wrote result.html')

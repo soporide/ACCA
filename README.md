@@ -1,6 +1,8 @@
 # ACCA experiments
 
-Open [the results report](result.html) to view the comparisons, figures and animations. The analysis reads the bundled **Sample data**. Results describe performance on the included samples.
+[Open the results report in your browser](https://soporide.github.io/ACCA/). Choose **Save report offline** at the top of the report to keep the tables, charts, animated GIFs and downloadable results in a single HTML file. You can also open [result.html](result.html) directly after saving it to your computer.
+
+The analysis reads the bundled **Sample data**. Results describe performance on the included samples.
 
 ## Run
 
@@ -20,7 +22,7 @@ The complete run evaluates both link-loss profiles, fits and evaluates the timin
 | `python link_loss/run.py --profile pilot` | Full link-loss comparison, replayed with the supplied model weights. Add `--refit` to repeat training. |
 | `python comparisons/run.py` | Recorded connectivity, paired availability, matched link loss and the earlier timing comparisons. |
 | `python standby/run.py` | Fit and evaluate the AV0–AV3 standby timing readers. |
-| `python report.py` | Rebuild the English report using the packaged result tables and media. |
+| `python report.py` | Rebuild the single-file English report from the packaged results and media. |
 
 ## Sample data
 

@@ -1,0 +1,15 @@
+{
+  "profile": "pilot",
+  "data": "Sample data",
+  "episodes": 80,
+  "predictions": 86400,
+  "metric_rows": 120,
+  "reference_metric_fields_per_row": 15,
+  "max_allowed_error_pp": 2e-05,
+  "training_seeds": [
+    7,
+    17,
+    27
+  ],
+  "refitted": false
+}

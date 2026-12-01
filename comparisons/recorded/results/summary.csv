@@ -1,0 +1,5 @@
+av,episodes,intervals,eligible_for_loss_rate,positive_to_zero,retained_at_least_one
+AV0,20,1200,242,20,222
+AV1,20,1200,1200,0,1200
+AV2,20,1200,636,20,566
+AV3,20,1200,1200,0,1200

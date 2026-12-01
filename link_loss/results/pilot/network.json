@@ -1,0 +1,29 @@
+{
+  "profile": "pilot",
+  "episode_id": "slow_low-014",
+  "condition": "slow_low",
+  "protocol": "held_out",
+  "fold": 3,
+  "training_seed": 7,
+  "delay_steps": 0,
+  "selection": "largest one-step drop in largest component size; then net link loss, episode ID, index",
+  "selected_start_index": 3,
+  "node_count": 24,
+  "largest_component_before": 24,
+  "recovered_at_ms": 1510,
+  "largest_component_after": 16,
+  "endpoint_component_sizes": [
+    16,
+    8
+  ],
+  "selected_time_ms": [
+    540,
+    730
+  ],
+  "selected_observed_loss": 0.03529411764705882,
+  "selected_gcn_forecast": 0.06317374855279922,
+  "validated_episode_targets": 60,
+  "first_index": 3,
+  "last_snapshot_index": 15,
+  "frames": 24
+}

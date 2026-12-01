@@ -1,0 +1,1855 @@
+{
+  "analysis_sha256": "0154c5a6ff010ea9622e186d1b6446240bd52f6981a9f95445deac4f0d5d2e90",
+  "fit_sha256": "0b512c8140cab2a04430e8fb55c82f0879ee5a06c8a6bc6297cce9e88eb7c681",
+  "checkpoint_sha256": "af315da7290bcb1b76e53181e4d17a9059455a079fd58f2dd763a8da00a23c3e",
+  "encoder_sha256": "808b4a87424a344bb387c6068fe2e2db1475e156d0c1bc9a2edb4029bec89a00",
+  "cells": [
+    {
+      "condition": "precursor",
+      "clock": "fixed",
+      "n": 96,
+      "events": 62,
+      "policies": {
+        "scheduled": {
+          "down_ms": 73.22916666666667,
+          "discounted_return": 1.0051368574951685,
+          "onset_covered": 26,
+          "grants": 96
+        },
+        "reactive": {
+          "down_ms": 19.6875,
+          "discounted_return": 1.041671405796376,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "telemetry": {
+          "down_ms": 19.6875,
+          "discounted_return": 1.041671405796376,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "raw_acca": {
+          "down_ms": 14.270833333333334,
+          "discounted_return": 1.04559702393721,
+          "onset_covered": 33,
+          "grants": 96
+        },
+        "acca_head": {
+          "down_ms": 23.75,
+          "discounted_return": 1.0390624357031262,
+          "onset_covered": 0,
+          "grants": 96
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 49.479166666666664,
+          "ci95": [
+            36.66666666666667,
+            62.395833333333336
+          ]
+        },
+        "reactive": {
+          "ms_saved": -4.0625,
+          "ci95": [
+            -12.1875,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -4.0625,
+          "ci95": [
+            -12.1875,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": -9.479166666666666,
+          "ci95": [
+            -18.645833333333332,
+            -2.083333333333333
+          ]
+        }
+      },
+      "no_standby_ms": 119.375,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 58.958333333333336,
+          "ci95": [
+            47.29166666666667,
+            70.7317708333333
+          ]
+        },
+        "reactive": {
+          "ms_saved": 5.416666666666667,
+          "ci95": [
+            1.1458333333333335,
+            9.898437499999963
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 5.416666666666667,
+          "ci95": [
+            1.1458333333333335,
+            9.898437499999963
+          ]
+        },
+        "acca_head": {
+          "ms_saved": 9.479166666666666,
+          "ci95": [
+            2.083333333333333,
+            18.645833333333332
+          ]
+        }
+      }
+    },
+    {
+      "condition": "precursor",
+      "clock": "irregular",
+      "n": 96,
+      "events": 62,
+      "policies": {
+        "scheduled": {
+          "down_ms": 72.5,
+          "discounted_return": 1.0052710762325363,
+          "onset_covered": 24,
+          "grants": 96
+        },
+        "reactive": {
+          "down_ms": 24.583333333333332,
+          "discounted_return": 1.0384851935211634,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "telemetry": {
+          "down_ms": 24.583333333333332,
+          "discounted_return": 1.0384851935211634,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "raw_acca": {
+          "down_ms": 13.645833333333334,
+          "discounted_return": 1.0461206663285227,
+          "onset_covered": 29,
+          "grants": 96
+        },
+        "acca_head": {
+          "down_ms": 29.166666666666668,
+          "discounted_return": 1.035544087277932,
+          "onset_covered": 0,
+          "grants": 96
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 43.333333333333336,
+          "ci95": [
+            30.9375,
+            56.24999999999999
+          ]
+        },
+        "reactive": {
+          "ms_saved": -4.583333333333333,
+          "ci95": [
+            -13.75,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -4.583333333333333,
+          "ci95": [
+            -13.75,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": -15.520833333333334,
+          "ci95": [
+            -24.6875,
+            -8.125
+          ]
+        }
+      },
+      "no_standby_ms": 119.375,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 58.854166666666664,
+          "ci95": [
+            46.666666666666664,
+            70.9375
+          ]
+        },
+        "reactive": {
+          "ms_saved": 10.9375,
+          "ci95": [
+            6.354166666666667,
+            15.625
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 10.9375,
+          "ci95": [
+            6.354166666666667,
+            15.625
+          ]
+        },
+        "acca_head": {
+          "ms_saved": 15.520833333333334,
+          "ci95": [
+            8.125,
+            24.6875
+          ]
+        }
+      }
+    },
+    {
+      "condition": "precursor",
+      "clock": "adaptive",
+      "n": 96,
+      "events": 62,
+      "policies": {
+        "scheduled": {
+          "down_ms": 74.58333333333333,
+          "discounted_return": 1.003889266848547,
+          "onset_covered": 20,
+          "grants": 96
+        },
+        "reactive": {
+          "down_ms": 23.75,
+          "discounted_return": 1.039265278143932,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "telemetry": {
+          "down_ms": 23.75,
+          "discounted_return": 1.039265278143932,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "raw_acca": {
+          "down_ms": 16.354166666666668,
+          "discounted_return": 1.0445613971125383,
+          "onset_covered": 30,
+          "grants": 96
+        },
+        "acca_head": {
+          "down_ms": 28.4375,
+          "discounted_return": 1.0362446254303277,
+          "onset_covered": 0,
+          "grants": 96
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 46.145833333333336,
+          "ci95": [
+            33.85416666666667,
+            58.33333333333333
+          ]
+        },
+        "reactive": {
+          "ms_saved": -4.6875,
+          "ci95": [
+            -14.0625,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -4.6875,
+          "ci95": [
+            -14.0625,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": -12.083333333333334,
+          "ci95": [
+            -22.604166666666664,
+            -3.333333333333334
+          ]
+        }
+      },
+      "no_standby_ms": 119.375,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 58.229166666666664,
+          "ci95": [
+            44.791666666666664,
+            70.94010416666663
+          ]
+        },
+        "reactive": {
+          "ms_saved": 7.395833333333333,
+          "ci95": [
+            1.666666666666667,
+            12.916666666666666
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 7.395833333333333,
+          "ci95": [
+            1.666666666666667,
+            12.916666666666666
+          ]
+        },
+        "acca_head": {
+          "ms_saved": 12.083333333333334,
+          "ci95": [
+            3.333333333333334,
+            22.604166666666664
+          ]
+        }
+      }
+    },
+    {
+      "condition": "independent_cue",
+      "clock": "fixed",
+      "n": 96,
+      "events": 62,
+      "policies": {
+        "scheduled": {
+          "down_ms": 73.22916666666667,
+          "discounted_return": 1.0051368574951685,
+          "onset_covered": 26,
+          "grants": 96
+        },
+        "reactive": {
+          "down_ms": 19.6875,
+          "discounted_return": 1.041671405796376,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "telemetry": {
+          "down_ms": 19.6875,
+          "discounted_return": 1.041671405796376,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "raw_acca": {
+          "down_ms": 50.625,
+          "discounted_return": 1.022872819958425,
+          "onset_covered": 10,
+          "grants": 96
+        },
+        "acca_head": {
+          "down_ms": 23.75,
+          "discounted_return": 1.0390624357031262,
+          "onset_covered": 0,
+          "grants": 96
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 49.479166666666664,
+          "ci95": [
+            36.66666666666667,
+            62.395833333333336
+          ]
+        },
+        "reactive": {
+          "ms_saved": -4.0625,
+          "ci95": [
+            -12.1875,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -4.0625,
+          "ci95": [
+            -12.1875,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": 26.875,
+          "ci95": [
+            9.791666666666666,
+            44.69010416666663
+          ]
+        }
+      },
+      "no_standby_ms": 119.375,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 22.604166666666668,
+          "ci95": [
+            5.3125,
+            39.58333333333333
+          ]
+        },
+        "reactive": {
+          "ms_saved": -30.9375,
+          "ci95": [
+            -46.770833333333336,
+            -17.083333333333332
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -30.9375,
+          "ci95": [
+            -46.770833333333336,
+            -17.083333333333332
+          ]
+        },
+        "acca_head": {
+          "ms_saved": -26.875,
+          "ci95": [
+            -44.690104166666664,
+            -9.791666666666666
+          ]
+        }
+      }
+    },
+    {
+      "condition": "independent_cue",
+      "clock": "irregular",
+      "n": 96,
+      "events": 62,
+      "policies": {
+        "scheduled": {
+          "down_ms": 72.5,
+          "discounted_return": 1.0052710762325363,
+          "onset_covered": 24,
+          "grants": 96
+        },
+        "reactive": {
+          "down_ms": 24.583333333333332,
+          "discounted_return": 1.0384851935211634,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "telemetry": {
+          "down_ms": 24.583333333333332,
+          "discounted_return": 1.0384851935211634,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "raw_acca": {
+          "down_ms": 48.020833333333336,
+          "discounted_return": 1.0245521725917863,
+          "onset_covered": 7,
+          "grants": 96
+        },
+        "acca_head": {
+          "down_ms": 29.166666666666668,
+          "discounted_return": 1.035544087277932,
+          "onset_covered": 0,
+          "grants": 96
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 43.333333333333336,
+          "ci95": [
+            30.9375,
+            56.24999999999999
+          ]
+        },
+        "reactive": {
+          "ms_saved": -4.583333333333333,
+          "ci95": [
+            -13.75,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -4.583333333333333,
+          "ci95": [
+            -13.75,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": 18.854166666666668,
+          "ci95": [
+            5.3125,
+            34.166666666666664
+          ]
+        }
+      },
+      "no_standby_ms": 119.375,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 24.479166666666668,
+          "ci95": [
+            7.291666666666666,
+            41.460937499999964
+          ]
+        },
+        "reactive": {
+          "ms_saved": -23.4375,
+          "ci95": [
+            -37.395833333333336,
+            -10.9375
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -23.4375,
+          "ci95": [
+            -37.395833333333336,
+            -10.9375
+          ]
+        },
+        "acca_head": {
+          "ms_saved": -18.854166666666668,
+          "ci95": [
+            -34.166666666666664,
+            -5.3125
+          ]
+        }
+      }
+    },
+    {
+      "condition": "independent_cue",
+      "clock": "adaptive",
+      "n": 96,
+      "events": 62,
+      "policies": {
+        "scheduled": {
+          "down_ms": 73.02083333333333,
+          "discounted_return": 1.004854180772761,
+          "onset_covered": 24,
+          "grants": 96
+        },
+        "reactive": {
+          "down_ms": 25.833333333333332,
+          "discounted_return": 1.0375828178101738,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "telemetry": {
+          "down_ms": 25.833333333333332,
+          "discounted_return": 1.0375828178101738,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "raw_acca": {
+          "down_ms": 48.645833333333336,
+          "discounted_return": 1.0240546816599914,
+          "onset_covered": 6,
+          "grants": 96
+        },
+        "acca_head": {
+          "down_ms": 30.104166666666668,
+          "discounted_return": 1.034783246367802,
+          "onset_covered": 0,
+          "grants": 96
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 42.916666666666664,
+          "ci95": [
+            30.520833333333336,
+            55.523437499999964
+          ]
+        },
+        "reactive": {
+          "ms_saved": -4.270833333333333,
+          "ci95": [
+            -12.8125,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -4.270833333333333,
+          "ci95": [
+            -12.8125,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": 18.541666666666668,
+          "ci95": [
+            4.580729166666669,
+            33.44010416666663
+          ]
+        }
+      },
+      "no_standby_ms": 119.375,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 24.375,
+          "ci95": [
+            7.291666666666666,
+            41.14583333333333
+          ]
+        },
+        "reactive": {
+          "ms_saved": -22.8125,
+          "ci95": [
+            -36.25,
+            -10.729166666666668
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -22.8125,
+          "ci95": [
+            -36.25,
+            -10.729166666666668
+          ]
+        },
+        "acca_head": {
+          "ms_saved": -18.541666666666668,
+          "ci95": [
+            -33.440104166666664,
+            -4.580729166666704
+          ]
+        }
+      }
+    },
+    {
+      "condition": "abrupt",
+      "clock": "fixed",
+      "n": 96,
+      "events": 62,
+      "policies": {
+        "scheduled": {
+          "down_ms": 73.22916666666667,
+          "discounted_return": 1.0051368574951685,
+          "onset_covered": 26,
+          "grants": 96
+        },
+        "reactive": {
+          "down_ms": 19.6875,
+          "discounted_return": 1.041671405796376,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "telemetry": {
+          "down_ms": 19.6875,
+          "discounted_return": 1.041671405796376,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "raw_acca": {
+          "down_ms": 19.6875,
+          "discounted_return": 1.041671405796376,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "acca_head": {
+          "down_ms": 23.75,
+          "discounted_return": 1.0390624357031262,
+          "onset_covered": 0,
+          "grants": 96
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 49.479166666666664,
+          "ci95": [
+            36.66666666666667,
+            62.395833333333336
+          ]
+        },
+        "reactive": {
+          "ms_saved": -4.0625,
+          "ci95": [
+            -12.1875,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -4.0625,
+          "ci95": [
+            -12.1875,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": -4.0625,
+          "ci95": [
+            -12.1875,
+            0.0
+          ]
+        }
+      },
+      "no_standby_ms": 119.375,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 53.541666666666664,
+          "ci95": [
+            41.66666666666667,
+            65.52083333333333
+          ]
+        },
+        "reactive": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "acca_head": {
+          "ms_saved": 4.0625,
+          "ci95": [
+            0.0,
+            12.1875
+          ]
+        }
+      }
+    },
+    {
+      "condition": "abrupt",
+      "clock": "irregular",
+      "n": 96,
+      "events": 62,
+      "policies": {
+        "scheduled": {
+          "down_ms": 72.5,
+          "discounted_return": 1.0052710762325363,
+          "onset_covered": 24,
+          "grants": 96
+        },
+        "reactive": {
+          "down_ms": 24.583333333333332,
+          "discounted_return": 1.0384851935211634,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "telemetry": {
+          "down_ms": 24.583333333333332,
+          "discounted_return": 1.0384851935211634,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "raw_acca": {
+          "down_ms": 24.583333333333332,
+          "discounted_return": 1.0384851935211634,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "acca_head": {
+          "down_ms": 29.166666666666668,
+          "discounted_return": 1.035544087277932,
+          "onset_covered": 0,
+          "grants": 96
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 43.333333333333336,
+          "ci95": [
+            30.9375,
+            56.24999999999999
+          ]
+        },
+        "reactive": {
+          "ms_saved": -4.583333333333333,
+          "ci95": [
+            -13.75,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -4.583333333333333,
+          "ci95": [
+            -13.75,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": -4.583333333333333,
+          "ci95": [
+            -13.75,
+            0.0
+          ]
+        }
+      },
+      "no_standby_ms": 119.375,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 47.916666666666664,
+          "ci95": [
+            35.83333333333333,
+            59.89583333333333
+          ]
+        },
+        "reactive": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "acca_head": {
+          "ms_saved": 4.583333333333333,
+          "ci95": [
+            0.0,
+            13.75
+          ]
+        }
+      }
+    },
+    {
+      "condition": "abrupt",
+      "clock": "adaptive",
+      "n": 96,
+      "events": 62,
+      "policies": {
+        "scheduled": {
+          "down_ms": 73.125,
+          "discounted_return": 1.0048500311767041,
+          "onset_covered": 27,
+          "grants": 96
+        },
+        "reactive": {
+          "down_ms": 28.75,
+          "discounted_return": 1.0356837046353558,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "telemetry": {
+          "down_ms": 28.75,
+          "discounted_return": 1.0356837046353558,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "raw_acca": {
+          "down_ms": 28.75,
+          "discounted_return": 1.0356837046353558,
+          "onset_covered": 0,
+          "grants": 96
+        },
+        "acca_head": {
+          "down_ms": 32.395833333333336,
+          "discounted_return": 1.0333334773763436,
+          "onset_covered": 0,
+          "grants": 96
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 40.729166666666664,
+          "ci95": [
+            28.4375,
+            53.4375
+          ]
+        },
+        "reactive": {
+          "ms_saved": -3.6458333333333335,
+          "ci95": [
+            -10.9375,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -3.6458333333333335,
+          "ci95": [
+            -10.9375,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": -3.6458333333333335,
+          "ci95": [
+            -10.9375,
+            0.0
+          ]
+        }
+      },
+      "no_standby_ms": 119.375,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 44.375,
+          "ci95": [
+            32.916666666666664,
+            56.25
+          ]
+        },
+        "reactive": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "acca_head": {
+          "ms_saved": 3.6458333333333335,
+          "ci95": [
+            0.0,
+            10.9375
+          ]
+        }
+      }
+    }
+  ],
+  "by_group": [
+    {
+      "env": "AV0",
+      "condition": "precursor",
+      "clock": "irregular",
+      "n": 24,
+      "events": 17,
+      "policies": {
+        "scheduled": {
+          "down_ms": 89.58333333333333,
+          "discounted_return": 0.9926331935206902,
+          "onset_covered": 4,
+          "grants": 24
+        },
+        "reactive": {
+          "down_ms": 19.583333333333332,
+          "discounted_return": 1.0415566445909943,
+          "onset_covered": 0,
+          "grants": 24
+        },
+        "telemetry": {
+          "down_ms": 19.583333333333332,
+          "discounted_return": 1.0415566445909943,
+          "onset_covered": 0,
+          "grants": 24
+        },
+        "raw_acca": {
+          "down_ms": 14.166666666666666,
+          "discounted_return": 1.045192746516741,
+          "onset_covered": 4,
+          "grants": 24
+        },
+        "acca_head": {
+          "down_ms": 19.583333333333332,
+          "discounted_return": 1.0415566445909943,
+          "onset_covered": 0,
+          "grants": 24
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 70.0,
+          "ci95": [
+            47.5,
+            94.16666666666667
+          ]
+        },
+        "reactive": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": -5.416666666666667,
+          "ci95": [
+            -11.25,
+            -0.4166666666666667
+          ]
+        }
+      },
+      "no_standby_ms": 133.75,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 75.41666666666667,
+          "ci95": [
+            53.75,
+            98.75
+          ]
+        },
+        "reactive": {
+          "ms_saved": 5.416666666666667,
+          "ci95": [
+            0.4166666666666667,
+            11.25
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 5.416666666666667,
+          "ci95": [
+            0.4166666666666667,
+            11.25
+          ]
+        },
+        "acca_head": {
+          "ms_saved": 5.416666666666667,
+          "ci95": [
+            0.4166666666666667,
+            11.25
+          ]
+        }
+      }
+    },
+    {
+      "env": "AV1",
+      "condition": "precursor",
+      "clock": "irregular",
+      "n": 24,
+      "events": 16,
+      "policies": {
+        "scheduled": {
+          "down_ms": 71.25,
+          "discounted_return": 1.008226900793814,
+          "onset_covered": 10,
+          "grants": 24
+        },
+        "reactive": {
+          "down_ms": 22.916666666666668,
+          "discounted_return": 1.040038288569969,
+          "onset_covered": 0,
+          "grants": 24
+        },
+        "telemetry": {
+          "down_ms": 22.916666666666668,
+          "discounted_return": 1.040038288569969,
+          "onset_covered": 0,
+          "grants": 24
+        },
+        "raw_acca": {
+          "down_ms": 9.583333333333334,
+          "discounted_return": 1.0488748124815557,
+          "onset_covered": 7,
+          "grants": 24
+        },
+        "acca_head": {
+          "down_ms": 41.25,
+          "discounted_return": 1.0282738635970434,
+          "onset_covered": 0,
+          "grants": 24
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 30.0,
+          "ci95": [
+            -2.0833333333333335,
+            61.25
+          ]
+        },
+        "reactive": {
+          "ms_saved": -18.333333333333332,
+          "ci95": [
+            -55.0,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": -18.333333333333332,
+          "ci95": [
+            -55.0,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": -31.666666666666668,
+          "ci95": [
+            -64.58333333333333,
+            -8.333333333333334
+          ]
+        }
+      },
+      "no_standby_ms": 125.0,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 61.666666666666664,
+          "ci95": [
+            40.0,
+            85.0
+          ]
+        },
+        "reactive": {
+          "ms_saved": 13.333333333333334,
+          "ci95": [
+            3.75,
+            23.75
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 13.333333333333334,
+          "ci95": [
+            3.75,
+            23.75
+          ]
+        },
+        "acca_head": {
+          "ms_saved": 31.666666666666668,
+          "ci95": [
+            8.333333333333334,
+            64.58333333333333
+          ]
+        }
+      }
+    },
+    {
+      "env": "AV2",
+      "condition": "precursor",
+      "clock": "irregular",
+      "n": 24,
+      "events": 13,
+      "policies": {
+        "scheduled": {
+          "down_ms": 61.666666666666664,
+          "discounted_return": 1.012942678640028,
+          "onset_covered": 3,
+          "grants": 24
+        },
+        "reactive": {
+          "down_ms": 27.5,
+          "discounted_return": 1.0364316577146602,
+          "onset_covered": 0,
+          "grants": 24
+        },
+        "telemetry": {
+          "down_ms": 27.5,
+          "discounted_return": 1.0364316577146602,
+          "onset_covered": 0,
+          "grants": 24
+        },
+        "raw_acca": {
+          "down_ms": 10.833333333333334,
+          "discounted_return": 1.0487131910529572,
+          "onset_covered": 11,
+          "grants": 24
+        },
+        "acca_head": {
+          "down_ms": 27.5,
+          "discounted_return": 1.0364316577146602,
+          "onset_covered": 0,
+          "grants": 24
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 34.166666666666664,
+          "ci95": [
+            11.666666666666666,
+            58.333333333333336
+          ]
+        },
+        "reactive": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": -16.666666666666668,
+          "ci95": [
+            -30.833333333333332,
+            -5.0
+          ]
+        }
+      },
+      "no_standby_ms": 102.08333333333333,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 50.833333333333336,
+          "ci95": [
+            23.333333333333332,
+            78.33333333333333
+          ]
+        },
+        "reactive": {
+          "ms_saved": 16.666666666666668,
+          "ci95": [
+            5.0,
+            30.833333333333332
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 16.666666666666668,
+          "ci95": [
+            5.0,
+            30.833333333333332
+          ]
+        },
+        "acca_head": {
+          "ms_saved": 16.666666666666668,
+          "ci95": [
+            5.0,
+            30.833333333333332
+          ]
+        }
+      }
+    },
+    {
+      "env": "AV3",
+      "condition": "precursor",
+      "clock": "irregular",
+      "n": 24,
+      "events": 16,
+      "policies": {
+        "scheduled": {
+          "down_ms": 67.5,
+          "discounted_return": 1.007281531975613,
+          "onset_covered": 7,
+          "grants": 24
+        },
+        "reactive": {
+          "down_ms": 28.333333333333332,
+          "discounted_return": 1.0359141832090304,
+          "onset_covered": 0,
+          "grants": 24
+        },
+        "telemetry": {
+          "down_ms": 28.333333333333332,
+          "discounted_return": 1.0359141832090304,
+          "onset_covered": 0,
+          "grants": 24
+        },
+        "raw_acca": {
+          "down_ms": 20.0,
+          "discounted_return": 1.041701915262837,
+          "onset_covered": 7,
+          "grants": 24
+        },
+        "acca_head": {
+          "down_ms": 28.333333333333332,
+          "discounted_return": 1.0359141832090304,
+          "onset_covered": 0,
+          "grants": 24
+        }
+      },
+      "differences": {
+        "scheduled": {
+          "ms_saved": 39.166666666666664,
+          "ci95": [
+            19.583333333333332,
+            57.5
+          ]
+        },
+        "reactive": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "raw_acca": {
+          "ms_saved": -8.333333333333334,
+          "ci95": [
+            -14.583333333333334,
+            -2.5
+          ]
+        }
+      },
+      "no_standby_ms": 116.66666666666667,
+      "raw_differences": {
+        "scheduled": {
+          "ms_saved": 47.5,
+          "ci95": [
+            25.0,
+            67.5
+          ]
+        },
+        "reactive": {
+          "ms_saved": 8.333333333333334,
+          "ci95": [
+            2.5,
+            14.583333333333334
+          ]
+        },
+        "telemetry": {
+          "ms_saved": 8.333333333333334,
+          "ci95": [
+            2.5,
+            14.583333333333334
+          ]
+        },
+        "acca_head": {
+          "ms_saved": 8.333333333333334,
+          "ci95": [
+            2.5,
+            14.583333333333334
+          ]
+        }
+      }
+    }
+  ],
+  "example": {
+    "group": "AV0",
+    "template": "AV0-baseline_patrol-0010",
+    "rep": 0,
+    "onset_tick": 89,
+    "duration_ticks": 21,
+    "clock_ticks": [
+      0,
+      5,
+      10,
+      18,
+      20,
+      22,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      78,
+      80,
+      82,
+      90,
+      92,
+      100,
+      108,
+      110,
+      115,
+      120
+    ],
+    "decisions": {
+      "scheduled": 90,
+      "reactive": 90,
+      "telemetry": 90,
+      "raw_acca": 90,
+      "acca_head": 90
+    },
+    "telemetry_relative": [
+      [
+        0,
+        1.0,
+        -51.71551425670949
+      ],
+      [
+        5,
+        1.0,
+        -51.60631966966301
+      ],
+      [
+        10,
+        0.981081081081081,
+        -50.87664043562192
+      ],
+      [
+        18,
+        0.9540540540540541,
+        -54.61626812654484
+      ],
+      [
+        20,
+        0.981081081081081,
+        -52.74015291895899
+      ],
+      [
+        22,
+        0.981081081081081,
+        -54.74277084179987
+      ],
+      [
+        30,
+        0.9594594594594594,
+        -53.788190006887596
+      ],
+      [
+        35,
+        0.981081081081081,
+        -52.75758944739739
+      ],
+      [
+        40,
+        1.0,
+        -51.33668557269892
+      ],
+      [
+        45,
+        0.9864864864864865,
+        -52.54295840425603
+      ],
+      [
+        50,
+        0.9864864864864865,
+        -55.35436495393198
+      ],
+      [
+        55,
+        0.9513513513513514,
+        -53.827017797852825
+      ],
+      [
+        60,
+        0.9864864864864865,
+        -53.124132283198044
+      ],
+      [
+        65,
+        0.9675675675675676,
+        -52.02657566244946
+      ],
+      [
+        70,
+        0.845945945945946,
+        -53.53495067419344
+      ],
+      [
+        78,
+        0.5918918918918918,
+        -62.464895414117215
+      ],
+      [
+        80,
+        0.5972972972972973,
+        -64.65880810438976
+      ],
+      [
+        82,
+        0.5351351351351351,
+        -68.71360384255192
+      ],
+      [
+        90,
+        0.0,
+        -115.0
+      ],
+      [
+        92,
+        0.0,
+        -115.0
+      ],
+      [
+        100,
+        0.0,
+        -115.0
+      ],
+      [
+        108,
+        0.0,
+        -115.0
+      ],
+      [
+        110,
+        1.0,
+        -56.264550811340825
+      ],
+      [
+        115,
+        0.9756756756756757,
+        -51.86286823301199
+      ],
+      [
+        120,
+        1.0,
+        -55.22695901921869
+      ]
+    ]
+  },
+  "test_templates": [
+    "AV0-baseline_patrol-0010",
+    "AV0-hub_condensation-0009",
+    "AV0-hub_condensation-0017",
+    "AV0-relay_surge-0007",
+    "AV0-rf_interference-0002",
+    "AV0-rf_interference-0015",
+    "AV1-mobility_rewire-0012",
+    "AV1-mobility_rewire-0016",
+    "AV1-relay_surge-0009",
+    "AV1-rf_interference-0019",
+    "AV1-sparse_fragmentation-0000",
+    "AV1-sparse_fragmentation-0008",
+    "AV2-baseline_patrol-0007",
+    "AV2-hub_condensation-0002",
+    "AV2-hub_condensation-0003",
+    "AV2-rf_interference-0010",
+    "AV2-sparse_fragmentation-0004",
+    "AV2-sparse_fragmentation-0018",
+    "AV3-baseline_patrol-0002",
+    "AV3-mobility_rewire-0008",
+    "AV3-mobility_rewire-0011",
+    "AV3-relay_surge-0015",
+    "AV3-rf_interference-0017",
+    "AV3-sparse_fragmentation-0012"
+  ],
+  "cutoffs": {
+    "scheduled": 85.0,
+    "telemetry": 1.0,
+    "raw_acca": 0.0018133173386255899,
+    "acca_head": 0.3062809411265481
+  },
+  "validation": {},
+  "condition_calibration": {
+    "scope": "Post-hoc sensitivity. On validation templates only, choose separate timing thresholds per known cue condition, granting all five policies the same information about deployment conditions. The fitted head and holdout templates are unchanged. The pooled primary results remain the main analysis.",
+    "cells": [
+      {
+        "condition": "precursor",
+        "clock": "irregular",
+        "n": 96,
+        "policies": {
+          "scheduled": {
+            "down_ms": 73.02083333333333,
+            "onset_covered": 20
+          },
+          "reactive": {
+            "down_ms": 24.583333333333332,
+            "onset_covered": 0
+          },
+          "telemetry": {
+            "down_ms": 5.208333333333333,
+            "onset_covered": 46
+          },
+          "raw_acca": {
+            "down_ms": 13.125,
+            "onset_covered": 38
+          },
+          "acca_head": {
+            "down_ms": 14.791666666666666,
+            "onset_covered": 34
+          }
+        },
+        "raw_differences": {
+          "scheduled": {
+            "ms_saved": 59.895833333333336,
+            "ci95": [
+              46.666666666666664,
+              72.91666666666667
+            ]
+          },
+          "reactive": {
+            "ms_saved": 11.458333333333334,
+            "ci95": [
+              6.354166666666667,
+              17.291666666666668
+            ]
+          },
+          "telemetry": {
+            "ms_saved": -7.916666666666667,
+            "ci95": [
+              -13.229166666666666,
+              -2.8125
+            ]
+          },
+          "acca_head": {
+            "ms_saved": 1.6666666666666667,
+            "ci95": [
+              -1.25,
+              4.791666666666667
+            ]
+          }
+        },
+        "differences": {
+          "scheduled": {
+            "ms_saved": 58.229166666666664,
+            "ci95": [
+              45.9375,
+              70.3125
+            ]
+          },
+          "reactive": {
+            "ms_saved": 9.791666666666666,
+            "ci95": [
+              6.041666666666667,
+              13.645833333333332
+            ]
+          },
+          "telemetry": {
+            "ms_saved": -9.583333333333334,
+            "ci95": [
+              -14.166666666666666,
+              -5.416666666666666
+            ]
+          },
+          "raw_acca": {
+            "ms_saved": -1.6666666666666667,
+            "ci95": [
+              -4.791666666666667,
+              1.25
+            ]
+          }
+        }
+      },
+      {
+        "condition": "independent_cue",
+        "clock": "irregular",
+        "n": 96,
+        "policies": {
+          "scheduled": {
+            "down_ms": 72.5,
+            "onset_covered": 24
+          },
+          "reactive": {
+            "down_ms": 24.583333333333332,
+            "onset_covered": 0
+          },
+          "telemetry": {
+            "down_ms": 24.583333333333332,
+            "onset_covered": 0
+          },
+          "raw_acca": {
+            "down_ms": 36.041666666666664,
+            "onset_covered": 0
+          },
+          "acca_head": {
+            "down_ms": 29.166666666666668,
+            "onset_covered": 0
+          }
+        },
+        "raw_differences": {
+          "scheduled": {
+            "ms_saved": 36.458333333333336,
+            "ci95": [
+              21.458333333333336,
+              50.83333333333333
+            ]
+          },
+          "reactive": {
+            "ms_saved": -11.458333333333334,
+            "ci95": [
+              -27.5,
+              0.0
+            ]
+          },
+          "telemetry": {
+            "ms_saved": -11.458333333333334,
+            "ci95": [
+              -27.5,
+              0.0
+            ]
+          },
+          "acca_head": {
+            "ms_saved": -6.875,
+            "ci95": [
+              -20.625,
+              0.0
+            ]
+          }
+        },
+        "differences": {
+          "scheduled": {
+            "ms_saved": 43.333333333333336,
+            "ci95": [
+              30.9375,
+              56.24999999999999
+            ]
+          },
+          "reactive": {
+            "ms_saved": -4.583333333333333,
+            "ci95": [
+              -13.75,
+              0.0
+            ]
+          },
+          "telemetry": {
+            "ms_saved": -4.583333333333333,
+            "ci95": [
+              -13.75,
+              0.0
+            ]
+          },
+          "raw_acca": {
+            "ms_saved": 6.875,
+            "ci95": [
+              0.0,
+              20.625
+            ]
+          }
+        }
+      },
+      {
+        "condition": "abrupt",
+        "clock": "irregular",
+        "n": 96,
+        "policies": {
+          "scheduled": {
+            "down_ms": 72.5,
+            "onset_covered": 24
+          },
+          "reactive": {
+            "down_ms": 24.583333333333332,
+            "onset_covered": 0
+          },
+          "telemetry": {
+            "down_ms": 24.583333333333332,
+            "onset_covered": 0
+          },
+          "raw_acca": {
+            "down_ms": 36.458333333333336,
+            "onset_covered": 1
+          },
+          "acca_head": {
+            "down_ms": 29.166666666666668,
+            "onset_covered": 0
+          }
+        },
+        "raw_differences": {
+          "scheduled": {
+            "ms_saved": 36.041666666666664,
+            "ci95": [
+              21.666666666666668,
+              49.7942708333333
+            ]
+          },
+          "reactive": {
+            "ms_saved": -11.875,
+            "ci95": [
+              -23.958333333333332,
+              -3.0208333333333335
+            ]
+          },
+          "telemetry": {
+            "ms_saved": -11.875,
+            "ci95": [
+              -23.958333333333332,
+              -3.0208333333333335
+            ]
+          },
+          "acca_head": {
+            "ms_saved": -7.291666666666667,
+            "ci95": [
+              -21.25,
+              5.520833333333334
+            ]
+          }
+        },
+        "differences": {
+          "scheduled": {
+            "ms_saved": 43.333333333333336,
+            "ci95": [
+              30.9375,
+              56.24999999999999
+            ]
+          },
+          "reactive": {
+            "ms_saved": -4.583333333333333,
+            "ci95": [
+              -13.75,
+              0.0
+            ]
+          },
+          "telemetry": {
+            "ms_saved": -4.583333333333333,
+            "ci95": [
+              -13.75,
+              0.0
+            ]
+          },
+          "raw_acca": {
+            "ms_saved": 7.291666666666667,
+            "ci95": [
+              -5.520833333333334,
+              21.25
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "paired_illustration": {
+    "selection": "First held-out window in group/template/replicate order where the frozen-change trigger covered onset in the precursor condition and lost more service time than telemetry with an independent cue. This example is selected to illustrate both outcomes. All windows enter the aggregate estimates.",
+    "group": "AV0",
+    "template": "AV0-baseline_patrol-0010",
+    "rep": 2,
+    "onset_tick": 61,
+    "duration_ticks": 19,
+    "clock_ticks": [
+      0,
+      8,
+      10,
+      12,
+      20,
+      28,
+      30,
+      32,
+      40,
+      45,
+      50,
+      52,
+      60,
+      65,
+      70,
+      78,
+      80,
+      85,
+      90,
+      98,
+      100,
+      102,
+      110,
+      112,
+      120
+    ],
+    "decisions": {
+      "precursor": {
+        "scheduled": 85,
+        "reactive": 65,
+        "telemetry": 65,
+        "raw_acca": 60,
+        "acca_head": 65
+      },
+      "independent_cue": {
+        "scheduled": 85,
+        "reactive": 65,
+        "telemetry": 65,
+        "raw_acca": 40,
+        "acca_head": 65
+      }
+    }
+  },
+  "clock_effects": {
+    "condition": "precursor",
+    "comparison": "milliseconds saved per window vs the same timing rule on the fixed 50 ms schedule",
+    "raw_acca": {
+      "irregular": {
+        "ms_saved": 0.625,
+        "ci95": [
+          -2.8125,
+          4.479166666666667
+        ]
+      },
+      "adaptive": {
+        "ms_saved": -2.0833333333333335,
+        "ci95": [
+          -6.354166666666667,
+          2.1875
+        ]
+      }
+    },
+    "acca_head": {
+      "irregular": {
+        "ms_saved": -5.416666666666667,
+        "ci95": [
+          -8.229166666666666,
+          -2.708333333333333
+        ]
+      },
+      "adaptive": {
+        "ms_saved": -4.6875,
+        "ci95": [
+          -9.479166666666666,
+          -0.10416666666666696
+        ]
+      }
+    }
+  }
+}

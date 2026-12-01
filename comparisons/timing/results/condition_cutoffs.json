@@ -1,0 +1,20 @@
+{
+  "precursor": {
+    "scheduled": 90.0,
+    "telemetry": 0.6737249908346623,
+    "raw_acca": 0.0013738587498664833,
+    "acca_head": 0.08878009152823475
+  },
+  "independent_cue": {
+    "scheduled": 85.0,
+    "telemetry": 1.0,
+    "raw_acca": 0.035799622535705566,
+    "acca_head": 0.3062809411265481
+  },
+  "abrupt": {
+    "scheduled": 85.0,
+    "telemetry": 1.0,
+    "raw_acca": 0.00020348404844601947,
+    "acca_head": 0.3062809411265481
+  }
+}

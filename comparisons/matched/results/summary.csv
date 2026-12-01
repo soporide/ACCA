@@ -1,0 +1,5 @@
+av,layer,intervals,qualifying_losses,loss_episodes,matched_pairs,equal_roster_pairs
+AV1,physical,48000,0,0,0,0
+AV1,service,48000,48,35,220,13
+AV3,physical,48000,0,0,0,0
+AV3,service,48000,27,21,139,16

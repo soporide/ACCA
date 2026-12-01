@@ -1,0 +1,200 @@
+{
+  "profile": "smoke",
+  "total": {
+    "episodes": 20,
+    "down_events": 6023,
+    "completed_outages": 4331,
+    "missed_completed_outages": 1424,
+    "open_outages_at_end": 1692,
+    "by_delay": {
+      "0": {
+        "detected": 2907,
+        "capture_without_delivery": 0,
+        "missed": 1424,
+        "arrival_at_or_after_recovery": 0,
+        "detected_delay_ms": {
+          "p50": 60.0,
+          "p95": 180.0
+        }
+      },
+      "1": {
+        "detected": 2907,
+        "capture_without_delivery": 0,
+        "missed": 1424,
+        "arrival_at_or_after_recovery": 1480,
+        "detected_delay_ms": {
+          "p50": 250.0,
+          "p95": 370.0
+        }
+      },
+      "2": {
+        "detected": 2775,
+        "capture_without_delivery": 132,
+        "missed": 1424,
+        "arrival_at_or_after_recovery": 1938,
+        "detected_delay_ms": {
+          "p50": 430.0,
+          "p95": 562.9999999999973
+        }
+      }
+    }
+  },
+  "by_condition": {
+    "fast_high": {
+      "episodes": 5,
+      "down_events": 2543,
+      "completed_outages": 1965,
+      "missed_completed_outages": 692,
+      "open_outages_at_end": 578,
+      "by_delay": {
+        "0": {
+          "detected": 1273,
+          "capture_without_delivery": 0,
+          "missed": 692,
+          "arrival_at_or_after_recovery": 0,
+          "detected_delay_ms": {
+            "p50": 60.0,
+            "p95": 180.0
+          }
+        },
+        "1": {
+          "detected": 1273,
+          "capture_without_delivery": 0,
+          "missed": 692,
+          "arrival_at_or_after_recovery": 665,
+          "detected_delay_ms": {
+            "p50": 250.0,
+            "p95": 370.0
+          }
+        },
+        "2": {
+          "detected": 1205,
+          "capture_without_delivery": 68,
+          "missed": 692,
+          "arrival_at_or_after_recovery": 865,
+          "detected_delay_ms": {
+            "p50": 430.0,
+            "p95": 560.0
+          }
+        }
+      }
+    },
+    "fast_low": {
+      "episodes": 5,
+      "down_events": 479,
+      "completed_outages": 203,
+      "missed_completed_outages": 25,
+      "open_outages_at_end": 276,
+      "by_delay": {
+        "0": {
+          "detected": 178,
+          "capture_without_delivery": 0,
+          "missed": 25,
+          "arrival_at_or_after_recovery": 0,
+          "detected_delay_ms": {
+            "p50": 90.0,
+            "p95": 220.0
+          }
+        },
+        "1": {
+          "detected": 178,
+          "capture_without_delivery": 0,
+          "missed": 25,
+          "arrival_at_or_after_recovery": 84,
+          "detected_delay_ms": {
+            "p50": 290.0,
+            "p95": 413.0000000000001
+          }
+        },
+        "2": {
+          "detected": 173,
+          "capture_without_delivery": 5,
+          "missed": 25,
+          "arrival_at_or_after_recovery": 124,
+          "detected_delay_ms": {
+            "p50": 470.0,
+            "p95": 604.0
+          }
+        }
+      }
+    },
+    "slow_high": {
+      "episodes": 5,
+      "down_events": 2585,
+      "completed_outages": 1961,
+      "missed_completed_outages": 678,
+      "open_outages_at_end": 624,
+      "by_delay": {
+        "0": {
+          "detected": 1283,
+          "capture_without_delivery": 0,
+          "missed": 678,
+          "arrival_at_or_after_recovery": 0,
+          "detected_delay_ms": {
+            "p50": 60.0,
+            "p95": 170.0
+          }
+        },
+        "1": {
+          "detected": 1283,
+          "capture_without_delivery": 0,
+          "missed": 678,
+          "arrival_at_or_after_recovery": 650,
+          "detected_delay_ms": {
+            "p50": 230.0,
+            "p95": 360.0
+          }
+        },
+        "2": {
+          "detected": 1232,
+          "capture_without_delivery": 51,
+          "missed": 678,
+          "arrival_at_or_after_recovery": 843,
+          "detected_delay_ms": {
+            "p50": 410.0,
+            "p95": 550.0
+          }
+        }
+      }
+    },
+    "slow_low": {
+      "episodes": 5,
+      "down_events": 416,
+      "completed_outages": 202,
+      "missed_completed_outages": 29,
+      "open_outages_at_end": 214,
+      "by_delay": {
+        "0": {
+          "detected": 173,
+          "capture_without_delivery": 0,
+          "missed": 29,
+          "arrival_at_or_after_recovery": 0,
+          "detected_delay_ms": {
+            "p50": 80.0,
+            "p95": 200.0
+          }
+        },
+        "1": {
+          "detected": 173,
+          "capture_without_delivery": 0,
+          "missed": 29,
+          "arrival_at_or_after_recovery": 81,
+          "detected_delay_ms": {
+            "p50": 270.0,
+            "p95": 390.0
+          }
+        },
+        "2": {
+          "detected": 165,
+          "capture_without_delivery": 8,
+          "missed": 29,
+          "arrival_at_or_after_recovery": 106,
+          "detected_delay_ms": {
+            "p50": 440.0,
+            "p95": 600.0
+          }
+        }
+      }
+    }
+  }
+}

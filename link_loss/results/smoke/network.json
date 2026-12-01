@@ -1,0 +1,29 @@
+{
+  "profile": "smoke",
+  "episode_id": "fast_high-004",
+  "condition": "fast_high",
+  "protocol": "held_out",
+  "fold": 0,
+  "training_seed": 7,
+  "delay_steps": 0,
+  "selection": "largest one-step drop in largest component size; then net link loss, episode ID, index",
+  "selected_start_index": 6,
+  "node_count": 24,
+  "largest_component_before": 24,
+  "recovered_at_ms": 1560,
+  "largest_component_after": 22,
+  "endpoint_component_sizes": [
+    22,
+    2
+  ],
+  "selected_time_ms": [
+    980,
+    1090
+  ],
+  "selected_observed_loss": 0.16666666666666666,
+  "selected_gcn_forecast": 0.14089779555797577,
+  "validated_episode_targets": 8,
+  "first_index": 3,
+  "last_snapshot_index": 11,
+  "frames": 16
+}
